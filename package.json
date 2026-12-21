@@ -1,0 +1,48 @@
+{
+  "name": "krikbuzz-live",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Real-time AI-powered live cricket match centre",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "dev:web": "vite --config vite.config.ts",
+    "build": "npm run build:api && npm run build:web",
+    "build:api": "tsc",
+    "build:web": "vite build --config vite.config.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run --root .",
+    "test:realtime": "node test/realtime-load.mjs",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "redis": "^4.7.0",
+    "ws": "^8.18.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.10.2",
+    "@types/pg": "^8.11.10",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.5.13",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.4.6",
+    "vitest": "^4.1.12"
+  }
+}

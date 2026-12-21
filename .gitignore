@@ -1,0 +1,12 @@
+node_modules/
+dist/
+web-dist/
+build/
+.env
+.env.production
+.env.local
+.env.*.local
+*.log
+coverage/
+.DS_Store
+README 2.md
